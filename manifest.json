@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Enable Right Click & Copy",
+  "description": "Riabilita tasto destro, selezione e copia su qualsiasi sito.",
+  "version": "1.0",
+  "icons": {
+    "48": "icon.png"
+  },
+  "permissions": ["scripting", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
+
